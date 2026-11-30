@@ -1,6 +1,6 @@
 # GTM Skills
 
-Six starter skills for go-to-market work. Each one is a folder with a `SKILL.md` inside, the format Claude Code, Codex and other coding agents all read.
+Seven starter skills for go-to-market work. Each one is a folder with a `SKILL.md` inside, the format Claude Code, Codex and other coding agents all read.
 
 ## The skills
 
@@ -10,6 +10,7 @@ Six starter skills for go-to-market work. Each one is a folder with a `SKILL.md`
 - **gtm-strategist** - GTM motion design (5-layer stack, channel strategy, budget allocation)
 - **discovery-prep** - Pre-call research briefs (4-layer research, objection handling, call playbooks)
 - **close-campaign** - Writes a finished campaign's results into past-campaigns/ and proposes what to change
+- **company-brain** - The five checks a client passes before any list is run or anything is sent (signed rules, do-not-contact, hold on stale proof, known accounts, proposals)
 
 ## Where they live
 
@@ -30,7 +31,7 @@ Edit a skill once in `gtm-skills/` and every agent gets the change. On Windows, 
 
 Run one by name: `/outbound-copywriter` in Claude Code, `$outbound-copywriter` in Codex. Or just ask for the job ("write a cold email for...") and the agent picks the skill from its description.
 
-The five writing and strategy skills are templates. The first time you use one, say: "Read this skill and customize it for my business. Interview me about what needs to change." The agent asks about your ICP, voice, tools and process, then rewrites the skill in place.
+The five writing and strategy skills are templates (company-brain and close-campaign are checks, used as they are). The first time you use one, say: "Read this skill and customize it for my business. Interview me about what needs to change." The agent asks about your ICP, voice, tools and process, then rewrites the skill in place.
 
 ## Adding your own
 

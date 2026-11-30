@@ -1,6 +1,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Claude_Code-Ready-blueviolet?style=for-the-badge" alt="Claude Code Ready" />
-  <img src="https://img.shields.io/badge/Skills-6_Included-orange?style=for-the-badge" alt="6 Skills" />
+  <img src="https://img.shields.io/badge/Skills-7_Included-orange?style=for-the-badge" alt="7 Skills" />
   <img src="https://img.shields.io/badge/Plugin-6_Commands-blueviolet?style=for-the-badge" alt="6 Plugin Commands" />
   <img src="https://img.shields.io/badge/Hooks-3_Production_Ready-green?style=for-the-badge" alt="3 Hooks" />
   <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License" />
@@ -12,7 +12,7 @@
 
 Read it as a playbook on the web: [GTM OS Kit](https://martechs.io/playbooks/gtm-os-kit). The full library of 56 installable [GTM skills for Claude Code](https://martechs.io/gtm-skills) lives on the same site.
 
-A Company OS gives Claude persistent context about your business — your tools, processes, voice, and team — so every session starts already knowing who you are. This kit is the starting point: the folder structure, six GTM skills, safety hooks, and a setup guide that takes you from clone to a working system in a single conversation.
+A Company OS gives Claude persistent context about your business — your tools, processes, voice, and team — so every session starts already knowing who you are. This kit is the starting point: the folder structure, seven GTM skills, a company-brain check that must pass before any list is run or anything is sent, safety hooks, and a setup guide that takes you from clone to a working system in a single conversation.
 
 Curated and customized by [Uday Kang](https://www.linkedin.com/in/uday-singh-kang/) at **Martechs**. Adapted from the open-source [Company OS Starter Kit](https://github.com/Workflowsio/company-os-starter-kit) by workflows.io.
 
@@ -30,7 +30,7 @@ At the center is `AGENTS.md`, the front page every agent reads on load. Codex an
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/repo-layout-dark.png">
-  <img src="assets/repo-layout-light.png" width="820" alt="Folder tree of the gtm-os-kit repo. At the root: AGENTS.md, the front page every agent reads, and CLAUDE.md, which imports it for Claude Code. blueprint/ is your Company OS to copy into your project: INDEX.md, company/ (overview, offers, rules, voice, team, accounts, gtm-stack, design-system), past-campaigns/, wiki/, hooks/, raw/ and archive/. gtm-skills/ holds one folder for each of the 6 skills. plugin/ holds the /workflows commands. .claude/skills/ and .agents/skills/ link the skills into Claude Code and Codex. .claude-plugin/ makes the plugin installable from GitHub.">
+  <img src="assets/repo-layout-light.png" width="820" alt="Folder tree of the gtm-os-kit repo. At the root: AGENTS.md, the front page every agent reads, and CLAUDE.md, which imports it for Claude Code. blueprint/ is your Company OS to copy into your project: INDEX.md, company/ (overview, offers, rules, voice, team, accounts, gtm-stack, design-system), past-campaigns/, wiki/, hooks/, raw/ and archive/. gtm-skills/ holds one folder for each of the 7 skills. plugin/ holds the /workflows commands. .claude/skills/ and .agents/skills/ link the skills into Claude Code and Codex. .claude-plugin/ makes the plugin installable from GitHub.">
 </picture>
 
 `blueprint/` is the part you copy into your own project and fill in. Start with `AGENTS.md` + `company/overview.md`. Add more as you go. A Company OS with 5 solid files beats one with 50 scattered files.
@@ -63,6 +63,7 @@ Copy this into your project and fill it in. Claude will interview you.
 | `blueprint/company/overview.md` | What you sell, ICP, positioning, metrics |
 | `blueprint/company/offers.md` | Prices and the customer proof you are cleared to use |
 | `blueprint/company/rules.md` | Claims you never make, never-invent rule, approval rules |
+| `blueprint/company/brain.md` | The five checks a client passes before any list is run or anything is sent |
 | `blueprint/company/team.md` | Roster, org structure, communication norms |
 | `blueprint/company/accounts.md` | Key accounts + CRM connection guide |
 | `blueprint/company/gtm-stack.md` | Your tools, data flow, what's working and broken |
@@ -81,7 +82,7 @@ Copy this into your project and fill it in. Claude will interview you.
 | `blueprint/archive/guide.md` | What goes in the archive folder |
 | `blueprint/raw/guide.md` | How to dump and process raw inputs |
 
-### `gtm-skills/` - 6 starter skills
+### `gtm-skills/` - 7 starter skills
 
 Each skill is a folder with a `SKILL.md` inside, the format Claude Code, Codex and other agents read.
 
@@ -93,6 +94,7 @@ Each skill is a folder with a `SKILL.md` inside, the format Claude Code, Codex a
 | `gtm-skills/gtm-strategist/SKILL.md` | GTM motion design, stack planning, budget allocation |
 | `gtm-skills/discovery-prep/SKILL.md` | Pre-call research briefs and conversation prep |
 | `gtm-skills/close-campaign/SKILL.md` | Writes a finished campaign's results into `past-campaigns/` and proposes what to change |
+| `gtm-skills/company-brain/SKILL.md` | The five checks a client passes before any list is run or anything is sent |
 | `gtm-skills/guide.md` | How to link, customize, and create skills |
 
 ### `plugin/` - Workflow Commands Plugin
@@ -173,6 +175,7 @@ Claude will:
 - Ask about your company, tools, team, and processes
 - Fill in every `{{placeholder}}` based on your answers
 - Adapt the structure to your business type
+- Run the company-brain check before your first list run or send
 - Suggest your first custom skill when done
 
 No manual markdown editing required.
@@ -183,7 +186,7 @@ No manual markdown editing required.
 
 ---
 
-## The 6 Skills
+## The 7 Skills
 
 Skills are reusable instruction sets that tell Claude HOW to do specific tasks. Each includes frameworks, step-by-step instructions, anti-patterns, and quality checks.
 
@@ -195,10 +198,11 @@ Skills are reusable instruction sets that tell Claude HOW to do specific tasks. 
 | **GTM Strategist** | GTM motion design, tool selection, channel strategy, budget allocation | `Design a GTM motion for our Series A launch` |
 | **Discovery Prep** | Pre-call research briefs with pain hypotheses, talking points, objection handling | `Prep me for a call with the VP Marketing at Acme Corp` |
 | **Close Campaign** | Records a finished campaign's results and replies, then proposes changes to your ICP, rules and skills | `Close out the fintech campaign from last week` |
+| **Company Brain** | The five checks a client passes before any list is run or anything is sent: signed rules, do-not-contact, a hold on stale proof, known accounts checked monthly, corrections filed as proposals | `Run the company-brain check for Acme` |
 
 Run one by name (`/outbound-copywriter` in Claude Code, `$outbound-copywriter` in Codex) or just ask for the job.
 
-These six are GTM-focused starters. The skill format works for any domain. Create skills for engineering, support, finance, HR, product - whatever your team does.
+These seven are GTM-focused starters. The skill format works for any domain. Create skills for engineering, support, finance, HR, product - whatever your team does.
 
 ---
 
@@ -208,7 +212,7 @@ These six are GTM-focused starters. The skill format works for any domain. Creat
 
 **Why markdown?** It is the universal format. Every AI tool reads it. Every developer knows it. No vendor lock-in. No proprietary format. Move it to any system at any time.
 
-**Why this structure?** AGENTS.md is the hub. Brain files are the spokes. Skills are the playbooks. Hooks are the guardrails. Each piece has one job. Add what you need, skip what you don't.
+**Why this structure?** AGENTS.md is the hub. Brain files are the spokes. Skills are the playbooks. Hooks are the guardrails. The company brain is the bar before anything goes out. Each piece has one job. Add what you need, skip what you don't.
 
 **AI-agnostic.** `AGENTS.md` and `SKILL.md` are the formats Claude Code, Codex and other coding agents read, so the same front page and the same skills load in each. The files are plain markdown. If you switch tools tomorrow, the context transfers. Only the hooks and the workflow plugin are Claude Code-specific, so in other agents the approval rules in `AGENTS.md` are the only guard.
 
