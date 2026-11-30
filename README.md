@@ -12,7 +12,7 @@
 
 Read it as a playbook on the web: [GTM OS Kit](https://martechs.io/playbooks/gtm-os-kit). The full library of 56 installable [GTM skills for Claude Code](https://martechs.io/gtm-skills) lives on the same site.
 
-A Company OS gives Claude persistent context about your business — your tools, processes, voice, and team — so every session starts already knowing who you are. This kit is the starting point: the folder structure, seven GTM skills, safety hooks, and a setup guide that takes you from clone to a working system in a single conversation.
+A Company OS gives Claude persistent context about your business — your tools, processes, voice, and team — so every session starts already knowing who you are. This kit is the starting point: the folder structure, seven GTM skills, a company-brain check that must pass before any list is run or anything is sent, safety hooks, and a setup guide that takes you from clone to a working system in a single conversation.
 
 Curated and customized by [Uday Kang](https://www.linkedin.com/in/uday-singh-kang/) at **Martechs**. Adapted from the open-source [Company OS Starter Kit](https://github.com/Workflowsio/company-os-starter-kit) by workflows.io.
 
@@ -175,6 +175,7 @@ Claude will:
 - Ask about your company, tools, team, and processes
 - Fill in every `{{placeholder}}` based on your answers
 - Adapt the structure to your business type
+- Run the company-brain check before your first list run or send
 - Suggest your first custom skill when done
 
 No manual markdown editing required.
@@ -185,7 +186,7 @@ No manual markdown editing required.
 
 ---
 
-## The 6 Skills
+## The 7 Skills
 
 Skills are reusable instruction sets that tell Claude HOW to do specific tasks. Each includes frameworks, step-by-step instructions, anti-patterns, and quality checks.
 
@@ -197,10 +198,11 @@ Skills are reusable instruction sets that tell Claude HOW to do specific tasks. 
 | **GTM Strategist** | GTM motion design, tool selection, channel strategy, budget allocation | `Design a GTM motion for our Series A launch` |
 | **Discovery Prep** | Pre-call research briefs with pain hypotheses, talking points, objection handling | `Prep me for a call with the VP Marketing at Acme Corp` |
 | **Close Campaign** | Records a finished campaign's results and replies, then proposes changes to your ICP, rules and skills | `Close out the fintech campaign from last week` |
+| **Company Brain** | The five checks a client passes before any list is run or anything is sent: signed rules, do-not-contact, a hold on stale proof, known accounts checked monthly, corrections filed as proposals | `Run the company-brain check for Acme` |
 
 Run one by name (`/outbound-copywriter` in Claude Code, `$outbound-copywriter` in Codex) or just ask for the job.
 
-These six are GTM-focused starters. The skill format works for any domain. Create skills for engineering, support, finance, HR, product - whatever your team does.
+These seven are GTM-focused starters. The skill format works for any domain. Create skills for engineering, support, finance, HR, product - whatever your team does.
 
 ---
 
@@ -210,7 +212,7 @@ These six are GTM-focused starters. The skill format works for any domain. Creat
 
 **Why markdown?** It is the universal format. Every AI tool reads it. Every developer knows it. No vendor lock-in. No proprietary format. Move it to any system at any time.
 
-**Why this structure?** AGENTS.md is the hub. Brain files are the spokes. Skills are the playbooks. Hooks are the guardrails. Each piece has one job. Add what you need, skip what you don't.
+**Why this structure?** AGENTS.md is the hub. Brain files are the spokes. Skills are the playbooks. Hooks are the guardrails. The company brain is the bar before anything goes out. Each piece has one job. Add what you need, skip what you don't.
 
 **AI-agnostic.** `AGENTS.md` and `SKILL.md` are the formats Claude Code, Codex and other coding agents read, so the same front page and the same skills load in each. The files are plain markdown. If you switch tools tomorrow, the context transfers. Only the hooks and the workflow plugin are Claude Code-specific, so in other agents the approval rules in `AGENTS.md` are the only guard.
 
