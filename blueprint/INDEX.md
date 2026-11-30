@@ -40,5 +40,6 @@
 | gtm-skills/gtm-strategist/SKILL.md | "Design a GTM motion..." | GTM strategy and stack planning |
 | gtm-skills/discovery-prep/SKILL.md | "Prep me for a call..." | Pre-call research briefs |
 | gtm-skills/close-campaign/SKILL.md | "Close out this campaign..." | Results into past-campaigns/, proposed brain updates |
+| gtm-skills/company-brain/SKILL.md | "Is this client ready?" | The five checks before any list is run or anything is sent |
 
 <!-- Add rows as you create new files. This index is the map. -->

@@ -272,7 +272,8 @@ This is the Company OS for **{{company_name}}**. It gives Claude full business c
 | "Design our GTM motion" | gtm-skills/gtm-strategist/SKILL.md | Go-to-market strategy and channel planning |
 | "Prep me for a call" | gtm-skills/discovery-prep/SKILL.md | Pre-call research briefs and conversation starters |
 | "Close out this campaign" | gtm-skills/close-campaign/SKILL.md | Writes results to past-campaigns/ and proposes brain updates |
-| {{intent_7}} | {{skill_path_7}} | {{skill_description_7}} |
+| "Is this client ready?" | gtm-skills/company-brain/SKILL.md | The five checks before any list is run or anything is sent |
+| {{intent_8}} | {{skill_path_8}} | {{skill_description_8}} |
 
 <!-- HOW TO CREATE A SKILL:
      1. Create gtm-skills/<name>/SKILL.md
@@ -309,6 +310,7 @@ company-os/
 │   ├── overview.md        # What you sell, ICP, positioning
 │   ├── offers.md          # Prices and the proof you can use
 │   ├── rules.md           # Claims you never make, approval rules
+│   ├── brain.md           # The five checks before any list is run or anything is sent
 │   ├── voice.md
 │   ├── team.md
 │   ├── accounts.md
@@ -316,7 +318,7 @@ company-os/
 │   └── design-system.md
 ├── past-campaigns/        # One file per finished campaign, with results
 ├── wiki/                  # Reference, playbooks, SOPs, deep-dives
-├── gtm-skills/            # Skills, one folder each (6 starters included)
+├── gtm-skills/            # Skills, one folder each (7 starters included)
 ├── archive/               # Completed projects, historical docs
 └── raw/                   # Input sources (call notes, CRM exports)
 ```
@@ -403,6 +405,7 @@ company-os/
 - [ ] Create company/overview.md with your company background
 - [ ] Create company/voice.md with your writing style guidelines
 - [ ] Fill in company/rules.md and company/offers.md (what you never claim, what proof you can use)
+- [ ] Run the company-brain skill: company/brain.md must pass its five checks before any list is run or anything is sent
 - [ ] Set up at least one MCP server (GitHub is the easiest starting point)
 - [ ] Create your first custom skill in gtm-skills/ (pick your most repeated task)
 - [ ] Add your safety guard rules for any connected tools, then run `bash .claude/hooks/test-safety-guard.sh`

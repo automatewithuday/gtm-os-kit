@@ -30,3 +30,4 @@
 - Everything stays a draft until {{owner}} approves it. Nothing goes to a sequencer, an inbox or a channel on an agent's own decision.
 - Work lists in batches of 100 rows. Check each batch before starting the next.
 - Changes to this file, the ICP or a skill are proposed first and made after {{owner}} says yes.
+- No list is run and nothing is sent for a client until company/brain.md passes the company-brain check (the five checks: signed rules, do-not-contact, a hold on stale proof, known accounts, proposals).

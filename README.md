@@ -1,6 +1,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Claude_Code-Ready-blueviolet?style=for-the-badge" alt="Claude Code Ready" />
-  <img src="https://img.shields.io/badge/Skills-6_Included-orange?style=for-the-badge" alt="6 Skills" />
+  <img src="https://img.shields.io/badge/Skills-7_Included-orange?style=for-the-badge" alt="7 Skills" />
   <img src="https://img.shields.io/badge/Plugin-6_Commands-blueviolet?style=for-the-badge" alt="6 Plugin Commands" />
   <img src="https://img.shields.io/badge/Hooks-3_Production_Ready-green?style=for-the-badge" alt="3 Hooks" />
   <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License" />
@@ -12,7 +12,7 @@
 
 Read it as a playbook on the web: [GTM OS Kit](https://martechs.io/playbooks/gtm-os-kit). The full library of 56 installable [GTM skills for Claude Code](https://martechs.io/gtm-skills) lives on the same site.
 
-A Company OS gives Claude persistent context about your business — your tools, processes, voice, and team — so every session starts already knowing who you are. This kit is the starting point: the folder structure, six GTM skills, safety hooks, and a setup guide that takes you from clone to a working system in a single conversation.
+A Company OS gives Claude persistent context about your business — your tools, processes, voice, and team — so every session starts already knowing who you are. This kit is the starting point: the folder structure, seven GTM skills, safety hooks, and a setup guide that takes you from clone to a working system in a single conversation.
 
 Curated and customized by [Uday Kang](https://www.linkedin.com/in/uday-singh-kang/) at **Martechs**. Adapted from the open-source [Company OS Starter Kit](https://github.com/Workflowsio/company-os-starter-kit) by workflows.io.
 
@@ -30,7 +30,7 @@ At the center is `AGENTS.md`, the front page every agent reads on load. Codex an
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/repo-layout-dark.png">
-  <img src="assets/repo-layout-light.png" width="820" alt="Folder tree of the gtm-os-kit repo. At the root: AGENTS.md, the front page every agent reads, and CLAUDE.md, which imports it for Claude Code. blueprint/ is your Company OS to copy into your project: INDEX.md, company/ (overview, offers, rules, voice, team, accounts, gtm-stack, design-system), past-campaigns/, wiki/, hooks/, raw/ and archive/. gtm-skills/ holds one folder for each of the 6 skills. plugin/ holds the /workflows commands. .claude/skills/ and .agents/skills/ link the skills into Claude Code and Codex. .claude-plugin/ makes the plugin installable from GitHub.">
+  <img src="assets/repo-layout-light.png" width="820" alt="Folder tree of the gtm-os-kit repo. At the root: AGENTS.md, the front page every agent reads, and CLAUDE.md, which imports it for Claude Code. blueprint/ is your Company OS to copy into your project: INDEX.md, company/ (overview, offers, rules, voice, team, accounts, gtm-stack, design-system), past-campaigns/, wiki/, hooks/, raw/ and archive/. gtm-skills/ holds one folder for each of the 7 skills. plugin/ holds the /workflows commands. .claude/skills/ and .agents/skills/ link the skills into Claude Code and Codex. .claude-plugin/ makes the plugin installable from GitHub.">
 </picture>
 
 `blueprint/` is the part you copy into your own project and fill in. Start with `AGENTS.md` + `company/overview.md`. Add more as you go. A Company OS with 5 solid files beats one with 50 scattered files.
@@ -63,6 +63,7 @@ Copy this into your project and fill it in. Claude will interview you.
 | `blueprint/company/overview.md` | What you sell, ICP, positioning, metrics |
 | `blueprint/company/offers.md` | Prices and the customer proof you are cleared to use |
 | `blueprint/company/rules.md` | Claims you never make, never-invent rule, approval rules |
+| `blueprint/company/brain.md` | The five checks a client passes before any list is run or anything is sent |
 | `blueprint/company/team.md` | Roster, org structure, communication norms |
 | `blueprint/company/accounts.md` | Key accounts + CRM connection guide |
 | `blueprint/company/gtm-stack.md` | Your tools, data flow, what's working and broken |
@@ -81,7 +82,7 @@ Copy this into your project and fill it in. Claude will interview you.
 | `blueprint/archive/guide.md` | What goes in the archive folder |
 | `blueprint/raw/guide.md` | How to dump and process raw inputs |
 
-### `gtm-skills/` - 6 starter skills
+### `gtm-skills/` - 7 starter skills
 
 Each skill is a folder with a `SKILL.md` inside, the format Claude Code, Codex and other agents read.
 
@@ -93,6 +94,7 @@ Each skill is a folder with a `SKILL.md` inside, the format Claude Code, Codex a
 | `gtm-skills/gtm-strategist/SKILL.md` | GTM motion design, stack planning, budget allocation |
 | `gtm-skills/discovery-prep/SKILL.md` | Pre-call research briefs and conversation prep |
 | `gtm-skills/close-campaign/SKILL.md` | Writes a finished campaign's results into `past-campaigns/` and proposes what to change |
+| `gtm-skills/company-brain/SKILL.md` | The five checks a client passes before any list is run or anything is sent |
 | `gtm-skills/guide.md` | How to link, customize, and create skills |
 
 ### `plugin/` - Workflow Commands Plugin
